@@ -1,0 +1,26 @@
+# Environments
+myenv/
+env/
+venv/
+.env
+
+# Python / Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+.pytest_cache/
+
+# Databases
+finance.db
+*.sqlite
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
